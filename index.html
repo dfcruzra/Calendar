@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fae6e8">
+<title>Para ti, Dayis · Calendario de adviento</title>
+<style>
+@font-face{font-family:Vibes;src:url(data:font/woff;base64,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) format("woff");font-display:swap}
+:root{--wine:#74213d;--ink:#45252e;--line:#d9aeb3;--paper:#fffbf2;--script:Vibes,"Brush Script MT",cursive}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 8% 0%,#fff7ec 0,transparent 38%),linear-gradient(122deg,#f7e3df,#fcecef 49%,#f4d7df);font:16px/1.5 system-ui,sans-serif;min-height:100vh}
+button,input,a{touch-action:manipulation}button{font:inherit;color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--wine);outline-offset:4px}
+main{width:min(92%,76rem);margin:auto;position:relative}.mast{display:flex;align-items:center;justify-content:space-between;padding:20px 0 14px;border-bottom:1px solid var(--line);font:italic 17px Georgia,serif;color:var(--wine)}.mast small,.small,.date{font:600 .67rem/1.5 system-ui;letter-spacing:.17em;text-transform:uppercase}
+header{text-align:center;padding:clamp(30px,4vw,66px) 0 28px;position:relative}h1{margin:0;font:clamp(4.5rem,9vw,8rem)/1.16 var(--script);color:var(--wine)}header p{margin:0;font:italic clamp(1.05rem,2vw,1.5rem) Georgia,serif}
+.flourish{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px auto 0;color:#ac6b72}.flourish:before,.flourish:after{content:"";width:50px;height:1px;background:var(--line)}
+.controls{display:flex;align-items:center;gap:clamp(16px,4vw,64px);padding:16px clamp(16px,3vw,36px);margin:10px 0 22px;border:1px solid #fffc;border-radius:18px;background:#fff9f6a6;backdrop-filter:blur(14px);box-shadow:0 4px 20px #8244560c}
+.controls label{font:1.12rem Georgia;white-space:nowrap}.controls output{font-weight:bold;color:var(--wine)}input{min-width:64px;flex:1;height:28px;accent-color:var(--wine);cursor:pointer}.sound{background:transparent;border:0;cursor:pointer;font-size:.85rem;padding:10px;color:var(--wine)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
+.card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:clamp(205px,18vw,288px);width:100%;padding:14px;text-align:center;cursor:pointer;border:1px solid #d8adb3;border-radius:16px;background:radial-gradient(ellipse at 48% 42%,#fffdf5,#f7eadc);box-shadow:0 5px 12px #6933450d,inset 0 0 0 4px #fff6;transition:transform .3s,box-shadow .3s,filter .4s,opacity .4s}
+.card:before{content:"";position:absolute;inset:7px;border:1px dashed #ad73734f;border-radius:11px;pointer-events:none}.card:nth-child(4n+2){background:radial-gradient(ellipse at 50% 44%,#fff6f3,#f4d5db)}.card:nth-child(4n+3){background:radial-gradient(ellipse at 48% 44%,#fff9ed,#f0ded4)}
+.card.feature{grid-column:span 2;background:radial-gradient(ellipse at 50% 50%,#fff6e9,#f1c6c9)}
+.card .date{align-self:flex-start;margin-left:5px;color:#7e4b56;font-size:.61rem}.art{width:66%;height:clamp(116px,11vw,180px);overflow:visible;filter:drop-shadow(0 6px 3px #74303f27)}.action{border:1px solid #c7a3a2;border-radius:30px;padding:4px 16px;background:#fff9f3;font:italic .96rem Georgia;color:var(--wine)}.action::after{content:" ↗"}.card:disabled{filter:grayscale(.9);opacity:.52;cursor:default}.card:disabled .action::after{content:""}.card:enabled:is(:hover,:focus-visible,:active){transform:translateY(-4px);box-shadow:0 9px 25px #9c526327,inset 0 0 26px #edafbba6}.card.current{border-color:var(--wine)}.card.opening .art{animation:unwrap .55s ease-in-out}.fx{position:fixed;inset:0;overflow:hidden;pointer-events:none}.fx i{position:absolute;color:#aa7162;animation:drift 7s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateY(-20px) rotate(25deg);opacity:.18}}@keyframes unwrap{to{transform:perspective(500px) rotateY(360deg) scale(.95)}}@keyframes reveal{from{opacity:0;transform:perspective(600px) rotateX(-12deg) translateY(12px)}}
+footer{text-align:center;margin:40px 0;color:var(--wine);font:2.1rem var(--script)}
+dialog{position:fixed;padding:clamp(24px,5vw,54px);width:min(92vw,490px);max-height:88dvh;overflow:auto;color:var(--ink);border:1px solid #cca3a5;border-radius:18px;background:linear-gradient(140deg,#fffaf0,#fff4ee);box-shadow:0 18px 90px #44203044;text-align:center}
+dialog[open]{animation:reveal .32s ease-out}dialog::backdrop{background:#41233366;backdrop-filter:blur(6px)}dialog .close{position:absolute;right:9px;top:9px;width:44px;height:44px;border:none;background:transparent;font-size:24px;cursor:pointer}
+dialog h2{margin:14px 0;font:normal clamp(1.8rem,5vw,2.7rem)/1.1 Georgia;color:var(--wine)}dialog p{line-height:1.65}.photo{max-width:100%;max-height:32vh;border:6px solid white;box-shadow:0 2px 8px #5432}.link{display:inline-block;background:var(--wine);color:white;padding:9px 19px;border-radius:24px;text-decoration:none}.signature{font:2rem var(--script);color:var(--wine);margin:18px 0 0}
+@media(min-width:1700px){main{width:min(84%,100rem)}}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{min-height:180px}.art{width:86%;height:110px}.controls{display:grid;grid-template-columns:1fr auto;gap:0 8px}.sound{grid-row:1;grid-column:2}input{grid-column:1/-1;width:100%}.mast small{font-size:.59rem}.feature .art{height:128px}}
+@media(max-width:340px){.grid{grid-template-columns:1fr}.card.feature{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<!-- Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE. -->
+</head>
+<body>
+<div class="fx" aria-hidden="true"></div>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<linearGradient id="silk" x2=".7" y2="1"><stop stop-color="#ffe1db"/><stop offset=".45" stop-color="#e6a2ae"/><stop offset="1" stop-color="#be687c"/></linearGradient>
+<linearGradient id="foil"><stop stop-color="#a36c4e"/><stop offset=".28" stop-color="#edc798"/><stop offset=".48" stop-color="#fff1c5"/><stop offset=".65" stop-color="#d5a36e"/><stop offset="1" stop-color="#ac765a"/></linearGradient>
+<linearGradient id="velvet" x2="1" y2="1"><stop stop-color="#a94f64"/><stop offset=".45" stop-color="#812440"/><stop offset="1" stop-color="#511933"/></linearGradient>
+<pattern id="plaid" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M3 0v18M0 3h18" stroke="#fff1e8" stroke-width="4" opacity=".55"/><path d="M8 0v18M0 8h18" stroke="#9b485f" opacity=".6"/></pattern>
+<path id="heartShape" d="M80 118C64 105 17 76 17 45C17 9 61 4 80 33C100 4 143 10 143 45C143 75 97 106 80 118Z"/>
+<g id="heart"><use href="#heartShape" fill="url(#silk)" stroke="#b77d82" stroke-width="2"/><use href="#heartShape" fill="url(#plaid)"/><use href="#heartShape" fill="none" transform="translate(4 3) scale(.95)" stroke="#ffecd7" stroke-dasharray="3 3"/></g>
+<g id="envelope" stroke-linejoin="round"><rect x="12" y="26" width="136" height="88" rx="5" fill="#f7e6d4" stroke="#b58a79" stroke-width="2"/><path d="m14 111 65-53 67 53" stroke="#c39e90" fill="#fff2e4"/><path d="M13 28 74 77q6 4 12-1l60-48z" fill="#fff7ed" stroke="#bb9284"/><path d="m19 30 56 42q5 4 10 0l54-42" fill="none" stroke="#d6b593" stroke-dasharray="3 3"/><circle cx="80" cy="74" r="20" fill="url(#velvet)" stroke="#ba7e80"/><circle cx="80" cy="74" r="16" fill="none" stroke="#d9a29d"/></g>
+<g id="gift"><rect x="29" y="45" width="102" height="69" rx="4" fill="url(#velvet)"/><rect x="29" y="45" width="102" height="69" rx="4" fill="url(#plaid)" opacity=".24"/><path d="M69 45h21v69H69z" fill="url(#foil)"/><rect x="23" y="40" width="114" height="17" rx="3" fill="url(#velvet)" stroke="#ba7c84"/><path d="M69 40h21v17H69z" fill="url(#foil)"/><path d="M80 39C30 45 30-12 62 17L80 39C102-7 140 20 99 36Z" fill="none" stroke="url(#foil)" stroke-width="8"/><circle cx="80" cy="39" r="7" fill="url(#foil)"/><circle cx="80" cy="84" r="20" fill="#ffebc9" stroke="#be9474"/></g>
+<symbol id="lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></g></symbol>
+</defs></svg>
+
+<main>
+<div class="mast"><span>De Daniel, para Dayis</span><small>Diciembre · 2026</small></div>
+<header><h1>Para ti, Dayis</h1><p>Tu calendario de adviento</p><div class="flourish" aria-hidden="true">✧</div></header>
+<section class="controls" aria-label="Controles del calendario"><label for="day">Simular día: <output id="value" for="day">día 20</output></label><input type="range" min="1" max="20" value="20" id="day"><button type="button" class="sound" aria-pressed="true" aria-label="Sonido">♫ Sonido activo</button></section>
+<section class="grid" aria-label="Tus veinte sorpresas">
+
+<button type="button" class="card feature" data-day="1" aria-haspopup="dialog">
+  <span class="date">05 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">1</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 1 · 05 dic</span>
+  <h2>El comienzo</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Hay historias que no sabes que empiezan mientras las vives. La nuestra empezó así, y hoy me alegra tanto haberla notado.</p>
+  <a class="link" href="https://open.spotify.com/search/Disfruto%20Carla%20Morrison" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="2" aria-haspopup="dialog">
+  <span class="date">06 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">2</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 2 · 06 dic</span>
+  <h2>Una mirada que recuerdo</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Hay una mirada tuya que se me quedó guardada. No necesité más para saber que quería seguir mirándote.</p>
+  <a class="link" href="https://open.spotify.com/search/Bendita%20tu%20luz%20Man%C3%A1" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="3" aria-haspopup="dialog">
+  <span class="date">07 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#gift"/><text x="80" y="92" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="24">3</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 3 · 07 dic</span>
+  <h2>Nuestra primera canción</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Hay canciones que suenan una y otra vez en la cabeza. Esta me recuerda a ti.</p>
+  <a class="link" href="https://open.spotify.com/search/Una%20y%20Otra%20Vez%20Manuel%20Medrano" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="4" aria-haspopup="dialog">
+  <span class="date">08 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">4</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 4 · 08 dic</span>
+  <h2>Un mensaje que llegó en el momento correcto</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>A veces basta con ver tu nombre en la pantalla para que el día cambie de ritmo. Hoy quería ser yo quien te dejara ese mensaje.</p>
+  <a class="link" href="https://open.spotify.com/search/Eres%20Caf%C3%A9%20Tacvba" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="5" aria-haspopup="dialog">
+  <span class="date">09 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#envelope"/><text x="80" y="81" text-anchor="middle" fill="#fff3dc" font-family="Georgia,serif" font-weight="bold" font-size="21">5</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 5 · 09 dic</span>
+  <h2>Nuestro primer plan</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>No importaba tanto el plan. Importaba que fuera contigo.</p>
+  <a class="link" href="https://open.spotify.com/search/Andar%20conmigo%20Julieta%20Venegas" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="6" aria-haspopup="dialog">
+  <span class="date">10 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#gift"/><text x="80" y="92" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="24">6</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 6 · 10 dic</span>
+  <h2>Una entrada a nuestra historia</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Admite a dos. Duración: toda la vida que nos alcance.</p>
+  <a class="link" href="https://open.spotify.com/search/Cinema%20Paradiso%20Ennio%20Morricone" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="7" aria-haspopup="dialog">
+  <span class="date">11 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#envelope"/><text x="80" y="81" text-anchor="middle" fill="#fff3dc" font-family="Georgia,serif" font-weight="bold" font-size="21">7</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 7 · 11 dic</span>
+  <h2>Una pequeña promesa</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Prometo cuidarte cuando estés cansada, celebrarte cuando algo salga bien y seguir escogiéndote en lo simple de los días.</p>
+  <a class="link" href="https://open.spotify.com/search/Hasta%20la%20ra%C3%ADz%20Natalia%20Lafourcade" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="8" aria-haspopup="dialog">
+  <span class="date">12 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#gift"/><text x="80" y="92" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="24">8</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 8 · 12 dic</span>
+  <h2>Un abrazo</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Si pudiera guardar un abrazo en una caja, sería este: largo, tranquilo y de los que arreglan el día.</p>
+  <p>Ya lo tienes, y el de verdad también.</p>
+  <a class="link" href="https://open.spotify.com/search/Te%20guardo%20Silvana%20Estrada" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="9" aria-haspopup="dialog">
+  <span class="date">13 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">9</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 9 · 13 dic</span>
+  <h2>Nuestro lugar</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Todos tenemos un lugar donde el tiempo se siente más lento. El nuestro es mejor porque estás tú.</p>
+  <a class="link" href="https://open.spotify.com/search/Brillas%20Le%C3%B3n%20Larregui" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card feature" data-day="10" aria-haspopup="dialog">
+  <span class="date">14 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">10</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 10 · 14 dic</span>
+  <h2>Lo que más admiro de ti</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Tu forma de sentir las cosas con el corazón.</p>
+  <p>Cómo haces que lo cotidiano se vea bonito.</p>
+  <p>Tu sonrisa cuando crees que nadie mira.</p>
+  <p>Lo valiente que eres, aunque a veces no lo notes.</p>
+  <p>La calma que me das sin proponértelo.</p>
+  <a class="link" href="https://open.spotify.com/search/Para%20tu%20amor%20Juanes" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="11" aria-haspopup="dialog">
+  <span class="date">15 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#envelope"/><text x="80" y="81" text-anchor="middle" fill="#fff3dc" font-family="Georgia,serif" font-weight="bold" font-size="21">11</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 11 · 15 dic</span>
+  <h2>Una fotografía especial</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Algunas fotos son un lugar al que se puede volver.</p>
+  <a class="link" href="https://open.spotify.com/search/Fotograf%C3%ADa%20Juanes" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="12" aria-haspopup="dialog">
+  <span class="date">16 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">12</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 12 · 16 dic</span>
+  <h2>Un día que repetiría</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Lo repetiría completo, sin cambiarle nada. Solo por volver a vivirlo contigo.</p>
+  <a class="link" href="https://open.spotify.com/search/T%C3%BA%20s%C3%AD%20sabes%20quererme%20Natalia%20Lafourcade" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="13" aria-haspopup="dialog">
+  <span class="date">17 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#gift"/><text x="80" y="92" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="24">13</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 13 · 17 dic</span>
+  <h2>Nuestra pequeña playlist</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Aquí empieza nuestra pequeña playlist. La primera la elegí yo. La siguiente quiero escucharla contigo y saber qué parte te gusta más.</p>
+  <a class="link" href="https://open.spotify.com/search/Una%20y%20Otra%20Vez%20Manuel%20Medrano" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="14" aria-haspopup="dialog">
+  <span class="date">18 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">14</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 14 · 18 dic</span>
+  <h2>Algo que quiero vivir contigo</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Quiero un viaje sin prisa, una tarde cualquiera que se vuelva favorita y muchos planes pequeños que, sumados, sean una vida.</p>
+  <a class="link" href="https://open.spotify.com/search/V%C3%A1monos%20a%20Marte%20Kevin%20Kaarl" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="15" aria-haspopup="dialog">
+  <span class="date">19 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#gift"/><text x="80" y="92" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="24">15</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 15 · 19 dic</span>
+  <h2>Una carta de bolsillo</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Esta es chiquita para que la lleves contigo.</p>
+  <p>Si un día dudas de lo que significas para mí, léela otra vez. Y guarda un poco de curiosidad: lo que viene está cerca.</p>
+  <a class="link" href="https://open.spotify.com/search/Ojos%20color%20sol%20Calle%2013" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="16" aria-haspopup="dialog">
+  <span class="date">20 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#envelope"/><text x="80" y="81" text-anchor="middle" fill="#fff3dc" font-family="Georgia,serif" font-weight="bold" font-size="21">16</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 16 · 20 dic</span>
+  <h2>Nuestro mundo</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Nuestro mundo cabe en una conversación larga, una canción compartida y un abrazo.</p>
+  <p>Es pequeño, pero es el lugar donde más quiero estar.</p>
+  <a class="link" href="https://open.spotify.com/search/Mi%20persona%20favorita%20Alejandro%20Sanz" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="17" aria-haspopup="dialog">
+  <span class="date">21 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#envelope"/><text x="80" y="81" text-anchor="middle" fill="#fff3dc" font-family="Georgia,serif" font-weight="bold" font-size="21">17</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 17 · 21 dic</span>
+  <h2>Un recuerdo inesperado</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Este no lo esperabas. A veces los mejores recuerdos son los que llegan sin avisar.</p>
+  <a class="link" href="https://open.spotify.com/search/La%20vie%20en%20rose%20%C3%89dith%20Piaf" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="18" aria-haspopup="dialog">
+  <span class="date">22 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">18</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 18 · 22 dic</span>
+  <h2>Gracias por existir en mi vida</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Gracias por tu paciencia, tu ternura y por ser tú. Mi vida es más bonita desde que estás en ella.</p>
+  <a class="link" href="https://open.spotify.com/search/Gracias%20a%20la%20vida%20Mercedes%20Sosa" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card" data-day="19" aria-haspopup="dialog">
+  <span class="date">23 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#gift"/><text x="80" y="92" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="24">19</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 19 · 23 dic</span>
+  <h2>Antes de Navidad</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Mañana llega el último regalo.</p>
+  <p>Prepárate, mi Prince: este será distinto a todos los demás.</p>
+  <a class="link" href="https://open.spotify.com/search/Noche%20de%20paz%20instrumental" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+
+<button type="button" class="card feature" data-day="20" aria-haspopup="dialog">
+  <span class="date">24 dic</span>
+  <svg class="art" viewBox="0 0 160 130" aria-hidden="true"><use href="#heart"/><text x="80" y="77" text-anchor="middle" fill="#6b263e" font-family="Georgia,serif" font-weight="bold" font-size="44">20</text></svg>
+  <span class="action"><svg class="lock" width="13" height="13" aria-hidden="true" style="display:none"><use href="#lock"/></svg> <span class="action-text">Abrir</span></span>
+</button>
+<template>
+  <span class="small">Día 20 · 24 dic</span>
+  <h2>El regalo que no cabe en una pantalla</h2>
+  <!-- Foto opcional: inserta aquí <img class="photo" src="data:image/jpeg;base64,..." alt="Descripción del recuerdo">. -->
+  <p>Llegaste al último regalo.</p>
+  <p>Y esta vez hay algo diferente.</p>
+  <p>No hay foto, ni canción, ni carta que pueda guardarse aquí.</p>
+  <p>Porque esta sorpresa no fue hecha para quedarse dentro de una pantalla.</p>
+  <p>Hay algo que llevo preparando para ti y que no puedo entregarte desde este pequeño mundo.</p>
+  <p>Tendrás que venir a reclamarlo conmigo, en persona.</p>
+  <p>No hay pista que te lo revele. Solo hay una manera de conocerlo: venir por él.</p>
+  <p>Lo hice pensando en ti. Y llevo tiempo esperando poder dártelo.</p>
+  <a class="link" href="https://open.spotify.com/search/Have%20Yourself%20a%20Merry%20Little%20Christmas%20instrumental" target="_blank" rel="noopener noreferrer">Buscar la canción en Spotify ↗</a>
+  <p class="signature">Con amor, Daniel</p>
+</template>
+</section><footer>Con amor, Daniel</footer></main>
+<dialog aria-labelledby="letter-title"><button class="close" type="button" aria-label="Cerrar carta" autofocus>×</button><div id="letter"></div></dialog>
+<script>
+'use strict';
+const slider = document.querySelector('#day');
+const output = document.querySelector('#value');
+const cards = [...document.querySelectorAll('.card')];
+const dialog = document.querySelector('dialog');
+const sound = document.querySelector('.sound');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const OPEN_SOUND_URL = ''; // Opcional: URL o data:audio/... para usar una campana propia.
+let audioContext;
+let pendingCard;
+let revealTimer;
+function ring() {
+  if (sound.getAttribute('aria-pressed') !== 'true') return;
+  if (OPEN_SOUND_URL) {
+    new Audio(OPEN_SOUND_URL).play().catch(() => {});
+    return;
+  }
+  const Context = window.AudioContext || window.webkitAudioContext;
+  if (!Context) return;
+  try {
+    audioContext ||= new Context();
+    audioContext.resume().catch(() => {});
+    const now = audioContext.currentTime;
+    for (const [frequency, delay] of [[784,0],[1174.66,.065],[1568,.12]]) {
+      const note = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+      note.frequency.value = frequency;
+      const start = now + delay;
+      gain.gain.setValueAtTime(.0001,start);
+      gain.gain.exponentialRampToValueAtTime(.065,start+.012);
+      gain.gain.exponentialRampToValueAtTime(.0001,start+.66);
+      note.connect(gain).connect(audioContext.destination);
+      note.start(start);
+      note.stop(start+.68);
+    }
+  } catch { /* La carta también abre si el dispositivo bloquea el audio. */ }
+}
+function cancelOpening() {
+  clearTimeout(revealTimer);
+  pendingCard?.classList.remove('opening');
+  pendingCard = null;
+}
+function updateDays() {
+  const day = Number(slider.value);
+  cancelOpening();
+  output.value = 'día ' + day;
+  slider.setAttribute('aria-valuetext',output.value);
+  for (const card of cards) {
+    const number = Number(card.dataset.day);
+    card.disabled = number > day;
+    card.classList.toggle('current',number === day);
+    card.querySelector('.lock').style.display = card.disabled ? 'inline' : 'none';
+    card.querySelector('.action-text').textContent = card.disabled ? 'Cerrado' : 'Abrir';
+    card.setAttribute('aria-label',(card.disabled ? 'Día cerrado: ' : 'Abrir día ') + number);
+  }
+}
+function openLetter(card) {
+  if (card.disabled || pendingCard || dialog.open) return;
+  pendingCard = card;
+  card.classList.add('opening');
+  ring();
+  revealTimer = setTimeout(() => {
+    const content = card.nextElementSibling.content.cloneNode(true);
+    document.querySelector('#letter').replaceChildren(content);
+    document.querySelector('#letter h2').id = 'letter-title';
+    cancelOpening();
+    card.focus({preventScroll:true});
+    dialog.showModal();
+  },reducedMotion.matches ? 0 : 540);
+}
+cards.forEach(card => card.addEventListener('click',() => openLetter(card)));
+slider.addEventListener('input',updateDays);
+sound.addEventListener('click',() => {
+  const enabled = sound.getAttribute('aria-pressed') !== 'true';
+  sound.setAttribute('aria-pressed',String(enabled));
+  sound.textContent = enabled ? '♫ Sonido activo' : '♫ Sin sonido';
+});
+dialog.querySelector('.close').addEventListener('click',() => dialog.close());
+dialog.addEventListener('click',event => {
+  if (event.target !== dialog) return;
+  const rect = dialog.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+});
+const particles = document.querySelector('.fx');
+for (let i = 0; i < 28; i++) {
+  const star = document.createElement('i');
+  star.textContent = '✦';
+  star.style.cssText = `left:${(i*47+3)%100}%;top:${(i*31+4)%100}%;font-size:${8+i%5}px;opacity:.45;animation-delay:-${i%7}s`;
+  particles.append(star);
+}
+updateDays();
+</script>
+</body></html>
