@@ -625,6 +625,88 @@ body:has(.jar-shortcut:not([hidden])) main { padding-bottom:60px; }
 .jar-space { position:relative; }
 @media(prefers-reduced-motion:reduce) { .pass-button { transform:none; } .pass-rotor,.jar-lid,.env-paper,.env-flap { transition:none; } }
 
+/* Actualización de diciembre: fotografías a sangre y reproductor integrado */
+#letter .memory-photo { margin:0; padding:0; border:0; width:100%; overflow:visible; }
+.memory-photo img { display:block; width:100%; height:auto; margin:0; padding:0; border:0; border-radius:0; }
+.memory-photo figcaption { color:var(--wine); font:italic 1rem/1.55 Georgia,serif; padding:10px 0 2px; }
+.music-card { text-align:left; padding:16px; background:#38243f; color:#fff7ee; border-radius:16px; }
+.music-card h3 { margin:0; font:1.35rem Georgia,serif; }
+.music-card .music-artist { margin:4px 0 12px; font-size:.9rem; color:#f3dbe2; }
+.music-card iframe { display:block; width:100%; height:152px; border:0; border-radius:12px; }
+.music-card p { margin:10px 0; }
+.music-card .media-note { color:#ead3df; }
+.controls { flex-wrap:wrap; }
+.simulation { display:flex; align-items:center; gap:6px; white-space:normal!important; font:400 .85rem system-ui!important; }
+.simulation input { flex:none; min-width:0; width:18px; height:18px; margin:0; accent-color:var(--wine); }
+#day:disabled { opacity:.5; cursor:default; }
+.christmas-count { margin:0 0 22px; padding:20px; text-align:center; background:#fff7efb3; border:1px solid #dbb0ad; border-radius:18px; color:var(--wine); }
+.christmas-count>span { font:2.2rem var(--script); }
+.count-values { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); max-width:450px; margin:10px auto 0; }
+.count-values div { padding:4px; }
+.count-values strong { display:block; font:1.7rem Georgia; font-variant-numeric:tabular-nums; }
+.count-values small { font-size:.72rem; }
+@media(max-width:650px) { .controls { grid-template-columns:1fr auto; } .simulation { grid-column:1/-1; } .controls .simulation input { width:18px; } }
+/* Sobres individuales y papel de lectura */
+.envelope-stage { --paper:#fff7ea; --envelope:#d7a796; --pocket:#e6b9ae; --seal:#74213d; touch-action:pan-y; }
+.envelope-stage .envelope { transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)); transform-style:preserve-3d; transition:transform .22s ease-out; background:var(--envelope); }
+.envelope-stage .env-paper { background:repeating-linear-gradient(var(--paper) 0 19px,#b39a8b44 20px); }
+.envelope-stage .env-pocket { background:linear-gradient(28deg,var(--pocket) 49%,var(--envelope) 50%,var(--paper) 51%); }
+.envelope-stage .env-flap { background:linear-gradient(var(--paper),var(--envelope)); }
+.envelope-stage .wax { background:var(--seal); }
+.envelope-stage.botanica { --paper:#eff3df; --envelope:#879887; --pocket:#c9d1b6; --seal:#557463; background:#eff0e2; }
+.envelope-stage.aniversario { --paper:#ffeadf; --envelope:#95465f; --pocket:#b96b83; --seal:#5c223a; background:radial-gradient(#fff3e5,#ebc1cb); }
+.envelope-stage.pergamino { --paper:#f4dfab; --envelope:#b58c57; --pocket:#d2b487; --seal:#855c39; background:#ede0c7; }
+#reader[data-paper="botanica"] { background:linear-gradient(135deg,#f8f8eb,#dce7d6); }
+#reader[data-paper="botanica"] .manuscript { border:1px solid #aabd9c; }
+#reader[data-paper="aniversario"] { background:radial-gradient(ellipse at top,#fff7ef,#f1cdda); }
+#reader[data-paper="aniversario"] .manuscript { border:double 5px #c4969c; background:#fffcf4bf; }
+#reader[data-paper="aniversario"] h2 { font:clamp(2.8rem,8vw,4.6rem)/1.1 var(--script); }
+#reader[data-paper="pergamino"] { background:linear-gradient(90deg,#dfc499,#fff1d2 15%,#fff1d2 85%,#dfc499); }
+#reader[data-paper="pergamino"] .manuscript { border-block:4px double #ae9266; }
+.letter-postscript { color:var(--wine); font-style:italic!important; border-top:1px solid #bd8e92; padding-top:18px; }
+/* Frasco cilíndrico: cuarenta facetas, hombros, cuello y tapa estriada */
+.jar-space { height:300px; perspective:900px; }
+.jar-shake,.jar-body { width:144px; height:200px; }
+.jar-body { transform:rotateX(-9deg) rotateY(var(--angle,0deg)); }
+.glass-wall,.glass-shoulder,.glass-neck,.cap-wall { position:absolute; display:block; backface-visibility:visible; border:0; box-shadow:none; }
+.glass-wall { top:31px; left:calc(50% - 5.85px); height:164px; width:11.7px; background:linear-gradient(90deg,#fff8,#fff1 22%,#c4a0b522 65%,#ffffff40); border-bottom:3px solid #fff7; transform:rotateY(var(--side)) translateZ(72px); }
+.glass-shoulder { top:5px; left:calc(50% - 5px); width:10px; height:29px; background:linear-gradient(#fffb,#ffffff33); transform:rotateY(var(--side)) translateZ(65px) rotateX(25deg); }
+.glass-neck { top:-9px; left:calc(50% - 4.7px); width:9.4px; height:17px; background:repeating-linear-gradient(0deg,#ffd8 0 2px,#b6a3a333 3px 5px); transform:rotateY(var(--side)) translateZ(59px); }
+.jar-rim,.jar-base { width:144px;height:144px;left:0;top:123px; border:5px double #fff9;background:#d9cad42c; }
+.jar-rim { width:118px;height:118px;left:13px;top:-65px;background:transparent;border:4px double #e6d8d7; }
+.jar-cap { position:absolute; top:-30px;left:0;width:144px;height:25px; transform-style:preserve-3d; transition:transform .95s cubic-bezier(.3,.1,.2,1); transform:translateY(0) rotateY(0deg); }
+.jar-lid,.uncapped .jar-lid { width:126px;height:126px;left:9px;top:-63px; border:2px solid #c69a3d; border-radius:50%; background:radial-gradient(ellipse at 35% 25%,#fff1ac,#d3ab48 78%); transform:rotateX(90deg); opacity:1; box-shadow:0 0 0 2px #f1cd75; transition:none; }
+.cap-wall { width:10px;height:25px;left:calc(50% - 5px);top:0;background:linear-gradient(90deg,#ad8128,#fbe087 32%,#b28429 70%,#e5bf5e); transform:rotateY(var(--side)) translateZ(63px); backface-visibility:hidden; }
+.uncapped .jar-cap { transform:translateY(-51px) rotateY(540deg); }
+.jar-label { top:90px;left:22px;transform:translateZ(73px); }
+.slip { top:57%; }
+.ticket-actions { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:10px; }
+.ticket-actions button { font-size:.84rem; }
+#print-ticket { display:none; }
+@media print {
+  body.printing-ticket { overflow:visible; background:white; }
+  body.printing-ticket>*:not(#print-ticket) { display:none!important; }
+  body.printing-ticket #print-ticket { display:block; color:#542b38; }
+  .printable-ticket { border:2px solid #af7886; border-radius:12px; padding:28px; max-width:700px; break-inside:avoid; }
+  .printable-ticket h2 { font:26px Georgia; }
+  .printable-ticket .bars { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+}
+@media(prefers-reduced-motion:reduce) { .envelope-stage .envelope,.jar-cap { transition:none; } }
+
+/* Reflejos de la escena: iluminan la superficie curva mientras gira el vidrio. */
+#jar-dialog { padding:clamp(20px,5vw,32px); }
+#jar-dialog h2 { margin:8px 24px 4px; font-size:clamp(1.65rem,5vw,2.1rem); }
+#jar-dialog>p { margin:10px 0 0; font-size:.86rem; }
+.jar-space { height:276px; }
+.jar-body { transform:rotateX(-15deg) rotateY(var(--angle,0deg)); }
+.glass-wall { background:linear-gradient(90deg,#e7dce620,#fff0 50%,#d2c0c822); border-bottom:1px solid #ffffffe0; }
+.glass-shoulder { background:linear-gradient(#fff9,#ffffff28); }
+.jar-space::after { content:""; pointer-events:none; position:absolute; left:50%; top:62px; width:144px; height:174px; transform:translateX(-50%); border-radius:25px 25px 23px 23px; border:1px solid #ad939771; background:linear-gradient(90deg,#c0a8b733 0%,#fff9 3%,#fff1 13%,#fff0 23%,#d2c0ca0d 78%,#fff8 92%,#c2a7b452 99%),linear-gradient(0deg,#bfaeb84a,#fff9 3%,#fff0 9%,#fff0 85%,#fff4 100%); box-shadow:inset 5px 0 11px #fff9,inset -5px 0 13px #b39fbb3e,inset 0 -4px 7px #fff8,0 8px 13px -9px #72404c77; }
+.jar-label { top:66px; left:22px; transform:translateZ(76px); background:#fff6e9f5; box-shadow:0 1px 3px #77455738; }
+.jar-cap { transition:transform 1.15s cubic-bezier(.2,.6,.25,1); }
+.drawing::after { animation:rattle .48s ease-in-out; }
+@media(prefers-reduced-motion:reduce) { .jar-cap { transition:none; } }
+
 </style>
 <!-- Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
 
@@ -739,7 +821,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE. -->
   
 <div class="mast"><span>De Daniel, para Dayis</span><small>Diciembre · 2026</small></div>
 <header><h1>Para ti, Dayis</h1><p>Tu calendario de adviento</p><div class="flourish" aria-hidden="true">✧</div></header>
-<section class="controls" aria-label="Controles del calendario"><label for="day">Simular día: <output id="value" for="day">día 20</output></label><input type="range" min="1" max="20" value="20" id="day"><button type="button" class="sound" aria-pressed="true" aria-label="Efectos de sonido">♫ Sonido activo</button></section>
+<section class="controls" aria-label="Controles del calendario"><label for="day">Día disponible: <output id="value" for="day">...</output></label><input type="range" min="0" max="20" value="0" id="day" disabled><label class="simulation"><input type="checkbox" id="simulation"> Simular fecha</label><button type="button" class="sound" aria-pressed="true" aria-label="Efectos de sonido">♫ Sonido activo</button></section>
+<section class="christmas-count" id="christmas-count" hidden aria-label="Cuenta regresiva para Navidad"><span>Ya casi es Navidad</span><div class="count-values"><div><strong id="count-days">00</strong><small>días</small></div><div><strong id="count-hours">00</strong><small>horas</small></div><div><strong id="count-minutes">00</strong><small>minutos</small></div><div><strong id="count-seconds">00</strong><small>segundos</small></div></div></section>
 <section class="grid" aria-label="Tus veinte sorpresas">
 <!-- Las veinte casillas se construyen a partir de CALENDARIO_DATA. -->
 
@@ -761,7 +844,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE. -->
   <h2 id="jar-title">Tu tarro de emociones</h2>
   <p>Gira el vidrio con el dedo o las flechas. Destápalo y elige cómo te sientes.</p>
   <div class="jar-space" tabindex="0" role="group" aria-label="Frasco giratorio. Usa las flechas para girar.">
-    <div class="jar-shake" aria-hidden="true"><div class="jar-body"><i class="jar-base"></i><i class="jar-rim"></i><i class="jar-lid"></i><span class="jar-label">Para Dayis</span></div></div>
+    <div class="jar-shake" aria-hidden="true"><div class="jar-body"><i class="jar-base"></i><i class="jar-rim"></i><div class="jar-cap"><i class="jar-lid"></i></div><span class="jar-label">Para Dayis</span></div></div>
     <span class="draw-paper" aria-hidden="true"></span>
   </div>
   <button class="secondary lid-toggle" aria-controls="moods">Destapar el tarro</button>
@@ -789,7 +872,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE. -->
 "use strict";
 
 // 1. Contenido editable. Las rutas son relativas a index.html. En las trivias, correcta empieza en 0.
-const MI_TELEFONO = "tu_numero_aqui";
+const MI_TELEFONO = "573142485540";
 const CALENDARIO_DATA = [
   {
     "dia": 1,
@@ -800,23 +883,25 @@ const CALENDARIO_DATA = [
     "mensaje": [
       "Dayis, hoy empieza nuestra cuenta regresiva hasta Navidad. Quería que lo primero que encontraras fuera mi voz y una foto de los dos. Así, desde la primera casilla, ya estamos juntos."
     ],
-    "audio": "audio_dia1.mp3",
     "sorpresas": [
       {
         "tipo": "foto",
-        "archivo": "foto_dia1.jpg",
-        "pie": "Aquí empieza diciembre.",
-        "descripcion": "Daniel y Dayis juntos"
+        "archivo": "De las primeras citas.jpg",
+        "pie": "Una de esas primeras citas en las que todavía estábamos descubriendo todo lo que hoy significa estar juntos.",
+        "descripcion": "De las primeras citas"
       },
       {
         "tipo": "carta",
-        "etiqueta": "Romper el primer sello",
+        "etiqueta": "Abrir el primer sobre",
+        "estilo": "lino",
         "parrafos": [
-          "Dayis, guardé mi voz aquí por una razón: cuando leas esto lejos de mí, también podrás oír cómo suena tu nombre cuando lo digo sonriendo."
+          "Dayis, te preparé estas veinte sorpresas para que cada diciembre tenga un recuerdo nuestro. Quiero que abras cada una a tu ritmo y sepas que detrás de cada detalle estoy pensando en ti."
         ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Disfruto%20Carla%20Morrison"
+    "audio": [
+      "Dia-1.m4a"
+    ]
   },
   {
     "dia": 2,
@@ -830,36 +915,34 @@ const CALENDARIO_DATA = [
     "sorpresas": [
       {
         "tipo": "foto",
-        "archivo": "foto_dia2.jpg",
-        "pie": "Esa mirada tuya.",
-        "descripcion": "Una mirada de Dayis en un momento compartido"
+        "archivo": "Nuestros ojitos con el peluchito.jpg",
+        "pie": "Nuestros ojitos y ese peluchito: un instante chiquito que me sigue sacando una sonrisa.",
+        "descripcion": "Nuestros ojitos con el peluchito"
       },
       {
         "tipo": "tarro",
         "etiqueta": "Abrir mi tarro de emociones"
       }
-    ],
-    "cancion": "https://open.spotify.com/search/Bendita%20tu%20luz%20Man%C3%A1"
+    ]
   },
   {
     "dia": 3,
     "fecha": "07 dic",
     "forma": "gift",
     "destacada": false,
-    "titulo": "Nuestra primera canción",
+    "titulo": "Nuestra canción",
     "mensaje": [
-      "Hay canciones que suenan una y otra vez en la cabeza. Esta me recuerda a ti."
+      "Hay canciones que hacen que una persona aparezca en tu cabeza antes de que termine la primera nota."
     ],
     "sorpresas": [
       {
-        "tipo": "carta",
-        "etiqueta": "Abrir mi carta",
-        "parrafos": [
-          "Pon esa canción que te gusta. Yo me quedo con ese segundo antes del coro, cuando tomas aire y ya sé que vas a cantar."
-        ]
+        "tipo": "musica",
+        "id": "0CDDwU919XTzp1xMTt8Mk6",
+        "titulo": "Una y Otra Vez",
+        "artista": "Manuel Medrano",
+        "motivo": "Porque quisiera seguir escogiendo compartir contigo cada momento bonito, una y otra vez."
       }
-    ],
-    "cancion": "https://open.spotify.com/search/Una%20y%20Otra%20Vez%20Manuel%20Medrano"
+    ]
   },
   {
     "dia": 4,
@@ -881,9 +964,36 @@ const CALENDARIO_DATA = [
         ],
         "correcta": 1,
         "respuesta": "Eso mismo. Me quedo más tranquilo cuando sé de ti."
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "Cuando tenemos poco tiempo para vernos, ¿qué detalle te hace sentir más querida?",
+        "opciones": [
+          "Una nota inesperada",
+          "Un abrazo largo",
+          "Un plan improvisado"
+        ],
+        "respuestas": [
+          "Quiero escribirte más.",
+          "Te debo muchos.",
+          "Me encanta sorprenderte."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué pequeño ritual te gustaría construir conmigo?",
+        "opciones": [
+          "Una llamada tranquila",
+          "Una foto cada vez que nos veamos",
+          "Una cita al mes"
+        ],
+        "respuestas": [
+          "Reservemos ese ratito.",
+          "Guardaremos una colección.",
+          "Hagámoslo realidad."
+        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Eres%20Caf%C3%A9%20Tacvba",
     "respuesta": {
       "titulo": "Compartir mi elección",
       "saludo": "Hola, Daniel. Abrí la sorpresa del día 4 y esta fue mi respuesta.",
@@ -899,47 +1009,39 @@ const CALENDARIO_DATA = [
     "mensaje": [
       "No importaba tanto el plan. Importaba que fuera contigo."
     ],
-    "audio": "audio_dia5.mp3",
     "sorpresas": [
+      {
+        "tipo": "foto",
+        "archivo": "Flores amarillas.jpg",
+        "pie": "Un poquito de sol en forma de flores, para recordarte lo bonita que haces mi vida.",
+        "descripcion": "Flores amarillas"
+      },
       {
         "tipo": "cita",
         "texto": "Mi lugar favorito de diciembre es ese pedacito de sofá que queda libre al lado tuyo."
-      },
-      {
-        "tipo": "carta",
-        "etiqueta": "La carta detrás de la frase",
-        "parrafos": [
-          "Si algún día tenemos ese sofá, déjame el lado más incómodo. Con tal de poder estirar la mano y encontrarte, me sirve cualquiera."
-        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Andar%20conmigo%20Julieta%20Venegas"
+    "audio": [
+      "Dia-5.m4a"
+    ]
   },
   {
     "dia": 6,
     "fecha": "10 dic",
     "forma": "gift",
     "destacada": false,
-    "titulo": "Una entrada a nuestra historia",
+    "titulo": "Una aventura juntos",
     "mensaje": [
-      "Admite a dos. Duración: toda la vida que nos alcance."
+      "Me encanta que podamos hacer especial cualquier lugar que visitemos."
     ],
     "sorpresas": [
       {
         "tipo": "foto",
-        "archivo": "foto_dia6.jpg",
-        "pie": "Primera fila, los dos.",
-        "descripcion": "Un recuerdo de una salida juntos"
-      },
-      {
-        "tipo": "carta",
-        "etiqueta": "Leer el pie de foto",
-        "parrafos": [
-          "Me gustan las fotos que salen un poquito movidas. Casi siempre quieren decir que justo antes de tomarlas estábamos muertos de risa."
-        ]
+        "archivo": "Conociendo una granja.jpg",
+        "pie": "Hasta conocer una granja se convirtió en un plan especial porque iba de tu mano.",
+        "descripcion": "Conociendo una granja"
       }
-    ],
-    "cancion": "https://open.spotify.com/search/Cinema%20Paradiso%20Ennio%20Morricone"
+    ]
   },
   {
     "dia": 7,
@@ -952,14 +1054,20 @@ const CALENDARIO_DATA = [
     ],
     "sorpresas": [
       {
+        "tipo": "foto",
+        "archivo": "En el mirador.jpg",
+        "pie": "El paisaje era hermoso, pero mi parte favorita fue poder compartirlo contigo.",
+        "descripcion": "En el mirador"
+      },
+      {
         "tipo": "carta",
         "etiqueta": "Desdoblar mi promesa",
+        "estilo": "botanica",
         "parrafos": [
-          "Quiero aprender cuándo necesitas un consejo y cuándo basta con prepararte algo caliente y sentarme a tu lado."
+          "Prometo seguir escuchándote con atención y cuidar esos detalles que hacen que un día ordinario se sienta nuestro. Quiero acompañarte también cuando las cosas no salgan como las imaginamos."
         ]
       }
-    ],
-    "cancion": "https://open.spotify.com/search/Hasta%20la%20ra%C3%ADz%20Natalia%20Lafourcade"
+    ]
   },
   {
     "dia": 8,
@@ -973,6 +1081,12 @@ const CALENDARIO_DATA = [
     ],
     "sorpresas": [
       {
+        "tipo": "foto",
+        "archivo": "En la luna.jpg",
+        "pie": "Nuestro recuerdo en la luna, uno de esos momentos que quisiera guardar para siempre.",
+        "descripcion": "En la luna"
+      },
+      {
         "tipo": "trivia",
         "pregunta": "Si pudiera enviarte algo por esta pantalla ahora mismo, ¿qué sería?",
         "opciones": [
@@ -982,9 +1096,36 @@ const CALENDARIO_DATA = [
         ],
         "correcta": 2,
         "respuesta": "De esos en los que ninguno pregunta qué hora es."
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "Si has tenido un día agotador, ¿qué prefieres que haga?",
+        "opciones": [
+          "Escucharte",
+          "Prepararte algo rico",
+          "Acompañarte en silencio"
+        ],
+        "respuestas": [
+          "Te escucharé con cariño.",
+          "Tengo pendiente consentirte.",
+          "Estaré a tu lado."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué te recarga más cuando estamos juntos?",
+        "opciones": [
+          "Caminar despacio",
+          "Reír hasta cansarnos",
+          "Una película abrazados"
+        ],
+        "respuestas": [
+          "Vamos a caminar.",
+          "Quiero más de esos momentos.",
+          "Ese asiento es tuyo."
+        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Te%20guardo%20Silvana%20Estrada",
     "respuesta": {
       "titulo": "Compartir mi elección",
       "saludo": "Hola, Daniel. Abrí la sorpresa del día 8 y esta fue mi respuesta.",
@@ -998,9 +1139,8 @@ const CALENDARIO_DATA = [
     "destacada": false,
     "titulo": "Nuestro lugar",
     "mensaje": [
-      "Todos tenemos un lugar donde el tiempo se siente más lento. El nuestro es mejor porque estás tú."
+      "Pensemos en los momentos que más nos han unido. Elige lo que sientas y cuéntame tus respuestas."
     ],
-    "audio": "audio_dia9.mp3",
     "sorpresas": [
       {
         "tipo": "trivia",
@@ -1012,9 +1152,36 @@ const CALENDARIO_DATA = [
         ],
         "correcta": 1,
         "respuesta": "¡En Nochebuena! Todavía nos quedan varias sorpresas por abrir."
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué hace que un lugar se convierta en nuestro favorito?",
+        "opciones": [
+          "Lo que hablamos",
+          "La aventura",
+          "La sensación de estar juntos"
+        ],
+        "respuestas": [
+          "Las conversaciones son tesoros.",
+          "Quiero muchas aventuras más.",
+          "Eso también siento yo."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Cuál de estos detalles repetiríamos?",
+        "opciones": [
+          "Una visita al mirador",
+          "Una escapadita",
+          "Un paseo por Pereira"
+        ],
+        "respuestas": [
+          "Con una vista hermosa.",
+          "Sin mirar el reloj.",
+          "Volvamos juntos."
+        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Brillas%20Le%C3%B3n%20Larregui",
     "respuesta": {
       "titulo": "Compartir mi elección",
       "saludo": "Hola, Daniel. Abrí la sorpresa del día 9 y esta fue mi respuesta.",
@@ -1034,8 +1201,13 @@ const CALENDARIO_DATA = [
       "Lo valiente que eres, aunque a veces no lo notes.",
       "La calma que me das sin proponértelo."
     ],
-    "audio": "audio_dia10.mp3",
     "sorpresas": [
+      {
+        "tipo": "foto",
+        "archivo": "En cine.jpg",
+        "pie": "Entre películas y crispetas, siempre voy a escoger el asiento que quede a tu lado.",
+        "descripcion": "En cine"
+      },
       {
         "tipo": "ticket",
         "acabado": "cine",
@@ -1056,9 +1228,38 @@ const CALENDARIO_DATA = [
           "Trato hecho. Te guardo la mano desde los avances.",
           "Entonces reservemos tiempo para caminar y comentar el final."
         ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué género te apetece para nuestra próxima función?",
+        "opciones": [
+          "Romance",
+          "Comedia",
+          "Suspenso",
+          "Animación"
+        ],
+        "respuestas": [
+          "Llevemos pañuelos.",
+          "Que sobren las risas.",
+          "Te guardo la mano.",
+          "Volvamos a ser niños un rato."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué compartimos durante la película?",
+        "opciones": [
+          "Crispetas",
+          "Nachos",
+          "Algo dulce"
+        ],
+        "respuestas": [
+          "Las más grandes.",
+          "Trato hecho.",
+          "Tú escoges el dulce."
+        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Para%20tu%20amor%20Juanes",
     "respuesta": {
       "titulo": "Nuestra función",
       "saludo": "Hola, Daniel. Ya escogí mi plan para nuestro día de cine.",
@@ -1079,7 +1280,11 @@ const CALENDARIO_DATA = [
           ]
         }
       ]
-    }
+    },
+    "audio": [
+      "Dia 10 - 1.m4a",
+      "Dia 10 - 2.m4a"
+    ]
   },
   {
     "dia": 11,
@@ -1088,72 +1293,116 @@ const CALENDARIO_DATA = [
     "destacada": false,
     "titulo": "Una fotografía especial",
     "mensaje": [
-      "Algunas fotos son un lugar al que se puede volver."
+      "Hoy guardé un recuerdo de un día que era completamente tuyo."
     ],
     "sorpresas": [
       {
         "tipo": "foto",
-        "archivo": "foto_dia11.jpg",
-        "pie": "Un instante para guardar.",
-        "descripcion": "Una fotografía especial de los dos"
-      },
-      {
-        "tipo": "carta",
-        "etiqueta": "Un detalle de esa foto",
-        "parrafos": [
-          "Si miras esta foto otra vez, escoge un detalle del fondo. Cuando nos veamos me lo cuentas y yo intento adivinar cuál fue."
-        ]
+        "archivo": "En su cumple.jpg",
+        "pie": "Celebrar tu vida y verte feliz: qué suerte la mía poder acompañarte en un día tan tuyo.",
+        "descripcion": "En su cumple"
       }
-    ],
-    "cancion": "https://open.spotify.com/search/Fotograf%C3%ADa%20Juanes"
+    ]
   },
   {
     "dia": 12,
     "fecha": "16 dic",
     "forma": "heart",
     "destacada": false,
-    "titulo": "Un día que repetiría",
+    "titulo": "Recuerdos que nos esperan",
     "mensaje": [
-      "Lo repetiría completo, sin cambiarle nada. Solo por volver a vivirlo contigo."
+      "Quiero que sigamos llenando nuestro mapa de lugares favoritos."
     ],
     "sorpresas": [
       {
-        "tipo": "carta",
-        "etiqueta": "Leer este recuerdo",
-        "parrafos": [
-          "Si pudiera volver a ese día, guardaría unos segundos más antes de despedirnos. A veces esa es mi parte favorita de un plan."
+        "tipo": "foto",
+        "archivo": "En el cristo de Belalcázar.jpg",
+        "pie": "Otro lugar que quedó grabado en nuestro mapa de recuerdos, junto a ti.",
+        "descripcion": "En el cristo de Belalcázar"
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "Si tuviéramos un fin de semana libre, ¿qué aventura te gustaría?",
+        "opciones": [
+          "Un pueblo nuevo",
+          "Un paseo entre montañas",
+          "Una tarde tranquila en casa"
+        ],
+        "respuestas": [
+          "Busquemos uno con calles bonitas.",
+          "Me imagino las fotos juntos.",
+          "Preparemos algo delicioso."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué guardarías de esa aventura?",
+        "opciones": [
+          "Una foto",
+          "Un objeto pequeño",
+          "Una nota escrita"
+        ],
+        "respuestas": [
+          "Quiero que salga espontánea.",
+          "Lo guardaremos de recuerdo.",
+          "La leeremos cuando volvamos."
         ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/T%C3%BA%20s%C3%AD%20sabes%20quererme%20Natalia%20Lafourcade"
+    "respuesta": {
+      "titulo": "Nuestro próximo paseo",
+      "saludo": "Daniel, estas son mis ideas para nuestra próxima aventura.",
+      "campos": []
+    }
   },
   {
     "dia": 13,
     "fecha": "17 dic",
     "forma": "gift",
     "destacada": false,
-    "titulo": "Nuestra pequeña playlist",
+    "titulo": "La banda sonora de nosotros",
     "mensaje": [
-      "Aquí empieza nuestra pequeña playlist. La primera la elegí yo. La siguiente quiero escucharla contigo y saber qué parte te gusta más."
+      "Hoy quiero descubrir un poquito más de tu mundo musical."
     ],
     "sorpresas": [
       {
-        "tipo": "trivia",
-        "pregunta": "En nuestra pequeña playlist, ¿quién escoge la siguiente canción?",
+        "tipo": "afinidad",
+        "pregunta": "¿Qué canción pondrías para un viaje juntos?",
         "opciones": [
-          "Tú",
-          "El vecino",
-          "El azar"
+          "Una canción para cantar",
+          "Una melodía tranquila",
+          "Algo que nos haga bailar"
         ],
-        "correcta": 0,
-        "respuesta": "Tu turno, Dayis. Quiero escucharla y que me cuentes por qué la elegiste."
+        "respuestas": [
+          "Quiero oírte cantar.",
+          "Perfecta para mirar por la ventana.",
+          "Entonces habrá que bailar."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿En qué momento preferirías escucharla conmigo?",
+        "opciones": [
+          "En el carro",
+          "Preparando la cena",
+          "En una noche de lluvia"
+        ],
+        "respuestas": [
+          "Me encanta ese plan.",
+          "Será nuestra pequeña fiesta.",
+          "Qué bonito suena."
+        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Una%20y%20Otra%20Vez%20Manuel%20Medrano",
     "respuesta": {
       "titulo": "Compartir mi elección",
       "saludo": "Hola, Daniel. Abrí la sorpresa del día 13 y esta fue mi respuesta.",
-      "campos": []
+      "campos": [
+        {
+          "nombre": "Canción que quieres dedicarme",
+          "tipo": "text"
+        }
+      ]
     }
   },
   {
@@ -1168,19 +1417,11 @@ const CALENDARIO_DATA = [
     "sorpresas": [
       {
         "tipo": "foto",
-        "archivo": "foto_dia14.jpg",
-        "pie": "Un plan de los nuestros.",
-        "descripcion": "Un recuerdo de un día compartido"
-      },
-      {
-        "tipo": "carta",
-        "etiqueta": "Una invitación para después",
-        "parrafos": [
-          "Quiero que un día salgamos sin más plan que doblar por la calle que se vea más bonita. Y si llueve, buscamos algo caliente y nos quedamos ahí."
-        ]
+        "archivo": "Una escapadita.jpg",
+        "pie": "Una escapadita de la rutina, con la mejor compañía que podría pedir.",
+        "descripcion": "Una escapadita"
       }
-    ],
-    "cancion": "https://open.spotify.com/search/V%C3%A1monos%20a%20Marte%20Kevin%20Kaarl"
+    ]
   },
   {
     "dia": 15,
@@ -1192,7 +1433,6 @@ const CALENDARIO_DATA = [
       "Esta es chiquita para que la lleves contigo.",
       "Si un día dudas de lo que significas para mí, léela otra vez. Y guarda un poco de curiosidad: lo que viene está cerca."
     ],
-    "audio": "audio_dia15.mp3",
     "sorpresas": [
       {
         "tipo": "vale",
@@ -1201,7 +1441,6 @@ const CALENDARIO_DATA = [
         "confirmacion": "Vale marcado para nuestra próxima noche juntos."
       }
     ],
-    "cancion": "https://open.spotify.com/search/Ojos%20color%20sol%20Calle%2013",
     "respuesta": {
       "titulo": "Nuestra cena",
       "saludo": "Hola, Daniel. Quiero canjear mi masaje y cena especial.",
@@ -1223,35 +1462,46 @@ const CALENDARIO_DATA = [
           ]
         }
       ]
-    }
+    },
+    "audio": [
+      "Dia 15.m4a"
+    ]
   },
   {
     "dia": 16,
     "fecha": "20 dic",
     "forma": "envelope",
     "destacada": false,
-    "titulo": "Nuestro mundo",
+    "titulo": "Felices ocho meses, mi niña",
     "mensaje": [
-      "Nuestro mundo cabe en una conversación larga, una canción compartida y un abrazo.",
-      "Es pequeño, pero es el lugar donde más quiero estar."
+      "20 de diciembre. Hoy quiero que abras un detalle especialmente nuestro."
     ],
     "sorpresas": [
+      {
+        "tipo": "foto",
+        "archivo": "Celebrando nuestros dos meses.jpg",
+        "pie": "Así celebrábamos dos meses. Hoy, cuando celebramos ocho meses, qué bonito mirar todo lo que hemos construido.",
+        "descripcion": "Celebrando nuestros dos meses"
+      },
+      {
+        "tipo": "carta",
+        "etiqueta": "Abrir nuestra carta de ocho meses",
+        "estilo": "aniversario",
+        "parrafos": [
+          "Por cierto, hoy cumplimos 8 meses y todavía me parece bonito que el tiempo haya encontrado la manera de acercarme a ti. Ocho meses en los que tu nombre se ha vuelto parte de mis días, de mis pensamientos y de esos pequeños sueños que, sin hacer ruido, voy construyendo.",
+          "No quiero que el amor se nos convierta en costumbre de olvidar lo extraordinario que es tenernos. Quiero seguir mirándote con curiosidad, queriéndote con intención y encontrando en lo cotidiano nuevas razones para elegirte.",
+          "Felices 8 meses, mi niña. Qué bonito coincidir contigo en este pedacito de vida 🤍"
+        ],
+        "posdata": "20 de diciembre · Que esta fecha sea la primera de muchas más que celebremos juntos."
+      },
       {
         "tipo": "ticket",
         "acabado": "cita",
         "titulo": "Una cita especial de salida juntos",
         "detalle": "Una tarde reservada para salir los dos. Elegimos el lugar juntos y dejamos el celular en el bolsillo.",
         "talon": "Pase para dos"
-      },
-      {
-        "tipo": "carta",
-        "etiqueta": "Abrir la invitación",
-        "parrafos": [
-          "Dayis, ¿salimos? Tengo ganas de arreglarme para verte, pasar por ti y caminar despacio aunque lleguemos tarde."
-        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Mi%20persona%20favorita%20Alejandro%20Sanz",
     "respuesta": {
       "titulo": "Nuestra salida",
       "saludo": "Hola, Daniel. Así me imagino nuestra cita.",
@@ -1296,9 +1546,36 @@ const CALENDARIO_DATA = [
         ],
         "correcta": 2,
         "respuesta": "Esa misma. Podemos inventarnos otra cuantas veces queramos."
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "Si pudiéramos repetir un momento, ¿qué preferirías?",
+        "opciones": [
+          "Nuestras primeras citas",
+          "Un reencuentro",
+          "Un viaje improvisado"
+        ],
+        "respuestas": [
+          "Me acuerdo con tanto cariño.",
+          "Ese abrazo vale mucho.",
+          "Planeemos el próximo."
+        ]
+      },
+      {
+        "tipo": "afinidad",
+        "pregunta": "¿Qué detalle te gustaría que guardara de hoy?",
+        "opciones": [
+          "Una foto",
+          "Una frase",
+          "Una nota de voz"
+        ],
+        "respuestas": [
+          "La voy a guardar.",
+          "Escríbemela.",
+          "Me encantará escucharte."
+        ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/La%20vie%20en%20rose%20%C3%89dith%20Piaf",
     "respuesta": {
       "titulo": "Compartir mi elección",
       "saludo": "Hola, Daniel. Abrí la sorpresa del día 17 y esta fue mi respuesta.",
@@ -1317,19 +1594,11 @@ const CALENDARIO_DATA = [
     "sorpresas": [
       {
         "tipo": "foto",
-        "archivo": "foto_dia18.jpg",
-        "pie": "Gracias por estar aquí.",
-        "descripcion": "Un recuerdo de Daniel y Dayis para volver a mirar"
-      },
-      {
-        "tipo": "carta",
-        "etiqueta": "Algo que quería decirte",
-        "parrafos": [
-          "A veces estoy en mitad de cualquier cosa y se me ocurre algo que te haría reír. Me encanta que mi cabeza te guarde ese puesto incluso en los días ocupados."
-        ]
+        "archivo": "Visitando otro mirador.jpg",
+        "pie": "Otro mirador, otra vista y las mismas ganas de seguir descubriendo el mundo contigo.",
+        "descripcion": "Visitando otro mirador"
       }
-    ],
-    "cancion": "https://open.spotify.com/search/Gracias%20a%20la%20vida%20Mercedes%20Sosa"
+    ]
   },
   {
     "dia": 19,
@@ -1341,19 +1610,21 @@ const CALENDARIO_DATA = [
       "Mañana llega el último regalo.",
       "Prepárate, mi Prince: este será distinto a todos los demás."
     ],
-    "audio": "audio_dia19.mp3",
     "sorpresas": [
       {
         "tipo": "carta",
         "etiqueta": "Desenrollar nuestro futuro",
+        "estilo": "pergamino",
         "parrafos": [
-          "Quiero una mañana en la que salgamos por pan y nos demoremos una hora porque encontramos una calle bonita. Quiero tomar fotos del camino y que alguna salga movida de tanto reírnos.",
-          "También quiero los planes que necesitan paciencia: ahorrar para un viaje, aprender a cocinar tu plato favorito y acompañarte en eso que hoy apenas te atreves a soñar.",
-          "Podemos empezar por algo pequeño. La próxima vez que nos veamos, escribe un lugar en un papelito. Yo escribo otro y escogemos juntos por dónde comenzar."
+          "Quiero descubrir lugares nuevos de tu mano y volver a los que ya nos hicieron felices. Quiero que tengamos tiempo para cocinar, conversar, planear y descansar juntos.",
+          "También quiero escuchar tus sueños y acompañarte mientras los haces realidad. Sigamos haciendo planes pequeños y grandes, con paciencia y mucho cariño.",
+          "Mañana abrimos el último regalo de este calendario. Hoy quería recordarte que todavía nos quedan muchísimos recuerdos por construir."
         ]
       }
     ],
-    "cancion": "https://open.spotify.com/search/Noche%20de%20paz%20instrumental"
+    "audio": [
+      "Dia 19.m4a"
+    ]
   },
   {
     "dia": 20,
@@ -1362,32 +1633,23 @@ const CALENDARIO_DATA = [
     "destacada": true,
     "titulo": "El regalo que no cabe en una pantalla",
     "mensaje": [
-      "Llegaste al último regalo.",
-      "Y esta vez hay algo diferente.",
-      "No hay foto, ni canción, ni carta que pueda guardarse aquí.",
-      "Porque esta sorpresa no fue hecha para quedarse dentro de una pantalla.",
-      "Hay algo que llevo preparando para ti y que no puedo entregarte desde este pequeño mundo.",
-      "Tendrás que venir a reclamarlo conmigo, en persona.",
-      "No hay pista que te lo revele. Solo hay una manera de conocerlo: venir por él.",
-      "Lo hice pensando en ti. Y llevo tiempo esperando poder dártelo."
+      "Llegamos juntos a Nochebuena. Cada recuerdo de este calendario me recuerda cuánto me gusta compartir mi vida contigo. El último regalo nos espera fuera de esta pantalla. Feliz Navidad, mi Prince. 🤍"
     ],
-    "audio": "audio_dia20.mp3",
     "sorpresas": [
+      {
+        "tipo": "foto",
+        "archivo": "Reencuentro Pereira.jpg",
+        "pie": "Volver a encontrarnos en Pereira me recordó lo especial que se siente tenerte cerca.",
+        "descripcion": "Reencuentro Pereira"
+      },
       {
         "tipo": "ticket",
         "acabado": "final",
         "titulo": "Reclamar un regalo físico real que tengo guardado para ti",
         "detalle": "Dayis, este talón se entrega en persona. Cuando nos veamos, enséñamelo y te daré lo que llevo guardando para ti.",
         "talon": "Entrega en persona"
-      },
-      {
-        "tipo": "collage",
-        "archivo": "foto_final.jpg",
-        "pie": "Nuestro diciembre, en una foto.",
-        "descripcion": "Fotografía final de los dos"
       }
     ],
-    "cancion": "https://open.spotify.com/search/Have%20Yourself%20a%20Merry%20Little%20Christmas%20instrumental",
     "respuesta": {
       "titulo": "Entrega del regalo",
       "saludo": "Hola, Daniel. ¡Quiero reclamar el regalo que guardaste para mí!",
@@ -1888,12 +2150,12 @@ function clock(seconds) {
   return Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
 }
 
-function voicePlayer(file) {
+function voicePlayer(file, index, total) {
   const player = element('section', 'surprise-panel voice');
   const audio = element('audio');
   audio.preload = 'metadata';
   const play = element('button', '', '▶');
-  const label = element('strong', '', 'Nota de voz de Daniel');
+  const label = element('strong', '', 'Nota de voz de Daniel' + (total > 1 ? ' · ' + (index + 1) + ' de ' + total : ''));
   const seek = element('input');
   seek.type = 'range';
   seek.min = 0;
@@ -1935,27 +2197,39 @@ function voicePlayer(file) {
   }
   audio.addEventListener('error', unavailable);
   sync();
-  audio.src = file;
+  audio.src = encodeURIComponent(file);
+  audio.addEventListener('play', () => {
+    for (const other of letter.querySelectorAll('audio')) if (other !== audio) other.pause();
+  });
   player.append(play, label, seek, time, status, audio);
   return player;
 }
 
 // 4. Elementos visuales y actividades.
 function photograph(item) {
-  const collage = item.tipo === 'collage';
-  const frame = element('figure', collage ? 'polaroid collage' : 'polaroid');
-  const img = element('img');
-  img.alt = item.descripcion;
-  img.addEventListener('error', () => {
-    frame.classList.remove('collage');
-    img.replaceWith(element('p', 'media-note', 'Esta foto aún está por llegar.'));
-  }, {once: true});
-  img.addEventListener('load', () => {
-    if (collage) frame.style.setProperty('--memory', 'url(' + JSON.stringify(img.src) + ')');
-  });
-  img.src = item.archivo;
-  frame.append(img, element('figcaption', '', item.pie));
+  const frame = element('figure', 'memory-photo');
+  const image = element('img');
+  image.alt = item.descripcion;
+  image.decoding = 'async';
+  image.addEventListener('error', () => {
+    image.replaceWith(element('p', 'media-note', 'Este recuerdo no pudo cargar. Comprueba que la foto esté junto al calendario.'));
+  }, {once:true});
+  image.src = encodeURIComponent(item.archivo);
+  frame.append(image, element('figcaption', '', item.pie));
   return frame;
+}
+
+function musicPlayer(item) {
+  const section = element('section', 'music-card');
+  section.append(element('h3', '', item.titulo), element('p', 'music-artist', item.artista));
+  const frame = element('iframe');
+  frame.title = item.titulo + ' — ' + item.artista;
+  frame.src = 'https://open.spotify.com/embed/track/' + encodeURIComponent(item.id) + '?utm_source=generator';
+  frame.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+  frame.allowFullscreen = true;
+  frame.loading = 'lazy';
+  section.append(frame, element('p', '', item.motivo), element('small','media-note','Necesita conexión a internet; Spotify puede ofrecer una muestra según la sesión.'));
+  return section;
 }
 
 function quote(item) {
@@ -2015,7 +2289,7 @@ function voucher(item, day) {
     refresh();
   });
   refresh();
-  panel.append(element('h3', 'voucher-title', item.titulo), element('p', '', item.detalle), button, response);
+  panel.append(element('h3', 'voucher-title', item.titulo), element('p', '', item.detalle), button, response, ticketActions(item, day));
   return panel;
 }
 
@@ -2039,7 +2313,7 @@ function putAway(download = false) {
   if (!envelopeSession || reader.classList.contains('folding')) return;
   const { item, day } = envelopeSession;
   if (download) {
-    const text = [day.titulo, '', ...item.parrafos, '', 'Con amor, Daniel'].join('\n\n');
+    const text = [day.titulo, '', ...item.parrafos, ...(item.posdata ? [item.posdata] : []), ...(item.estilo === 'aniversario' ? [] : ['Con amor, Daniel'])].join('\n\n');
     const url = URL.createObjectURL(new Blob([text], {type: 'text/plain;charset=utf-8'}));
     const link = element('a');
     link.href = url;
@@ -2061,15 +2335,35 @@ reader.querySelector('.close-envelope').addEventListener('click', () => putAway(
 reader.addEventListener('cancel', event => { event.preventDefault(); putAway(); });
 
 function scrollLetter(item, number) {
-  const stage = element('div', 'envelope-stage');
+  const stage = element('div', 'envelope-stage ' + item.estilo);
   const trigger = element('button', 'envelope');
   trigger.innerHTML = '<span class="env-paper">Dayis</span><span class="env-pocket"></span><span class="env-flap"></span><span class="wax">D</span>';
+  let dragStart = null;
+  let dragged = false;
+  stage.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    dragStart = {x:event.clientX,y:event.clientY};
+    dragged = false;
+    trigger.setPointerCapture(event.pointerId);
+  });
+  stage.addEventListener('pointermove', event => {
+    if (!event.isPrimary || reducedMotion.matches) return;
+    const box = stage.getBoundingClientRect();
+    const clamp = value => Math.max(-1, Math.min(1,value));
+    const x = dragStart ? (event.clientX-dragStart.x)/90 : (event.clientX-box.left-box.width/2)/(box.width/2);
+    const y = dragStart ? (event.clientY-dragStart.y)/90 : (event.clientY-box.top-box.height/2)/(box.height/2);
+    if (dragStart && Math.hypot(event.clientX-dragStart.x,event.clientY-dragStart.y)>12) dragged=true;
+    trigger.style.setProperty('--tilt-y',clamp(x)*32+'deg');
+    trigger.style.setProperty('--tilt-x',-clamp(y)*17+'deg');
+  });
+  function resetTilt(){ dragStart=null; trigger.style.removeProperty('--tilt-x');trigger.style.removeProperty('--tilt-y'); }
+  for(const event of ['pointerup','pointercancel','pointerleave']) stage.addEventListener(event,resetTilt);
   trigger.setAttribute('aria-label', item.etiqueta);
   trigger.setAttribute('aria-haspopup', 'dialog');
   trigger.setAttribute('aria-expanded', 'false');
   stage.append(trigger, element('span', 'env-label', item.etiqueta));
-  trigger.addEventListener('click', () => {
-    if (envelopeSession) return;
+  trigger.addEventListener('click', event => {
+    if ((dragged && event.detail) || envelopeSession) return;
     const day = CALENDARIO_DATA.find(entry => entry.dia === number);
     envelopeSession = {stage, trigger, day, item};
     stage.classList.add('active');
@@ -2079,8 +2373,11 @@ function scrollLetter(item, number) {
       if (!dialog.open || !stage.isConnected) { resetEnvelope(); return; }
       const title = element('h2', '', day.titulo);
       title.id = 'reader-title';
+      reader.dataset.paper = item.estilo;
       manuscript.replaceChildren(element('span', 'small', 'Carta del día ' + number), title,
-        ...item.parrafos.map(text => element('p', '', text)), element('p', 'signature', 'Con amor, Daniel'));
+        ...item.parrafos.map(text => element('p', '', text)));
+      if (item.posdata) manuscript.append(element('p','letter-postscript',item.posdata));
+      if (item.estilo !== 'aniversario') manuscript.append(element('p','signature','Con amor, Daniel'));
       reader.showModal();
       reader.scrollTop = 0;
     }, motionDelay(890));
@@ -2090,7 +2387,7 @@ function scrollLetter(item, number) {
 
 // Dos medias vueltas muestran las dos caras y completan los 360°.
 // La inclinación vive en el botón; el giro, en el rotor interior.
-function ticket(item) {
+function ticket(item, day) {
   const stage = element('div', 'pass-stage');
   const button = element('button', 'pass-button');
   const rotor = element('span', 'pass-rotor');
@@ -2153,7 +2450,9 @@ function ticket(item) {
   stage.addEventListener('pointerleave', neutral);
   button.addEventListener('click', e => { if (!e.detail || performance.now() >= ignoreClickUntil) flip(); });
   sync();
-  return stage;
+  const wrapper = element('section','ticket-wrap');
+  wrapper.append(stage,ticketActions(item, day));
+  return wrapper;
 }
 
 // Cada formulario prepara un borrador. El envío final se confirma en WhatsApp.
@@ -2193,8 +2492,8 @@ function answerForm(day, activity, selections) {
     e.preventDefault();
     invalidate();
     if (!form.reportValidity()) return;
-    if (day.sorpresas.some(i => i.tipo === 'trivia' || i.tipo === 'afinidad') && !selections.size) {
-      status.textContent = 'Elige primero una de las respuestas del juego.';
+    if (day.sorpresas.filter(i => i.tipo === 'trivia' || i.tipo === 'afinidad').some(i => !selections.has(i.pregunta))) {
+      status.textContent = 'Responde todas las preguntas del juego antes de continuar.';
       return;
     }
     const lines = [activity.saludo, ...Array.from(selections, ([name,val]) => name + ': ' + val)];
@@ -2274,10 +2573,14 @@ function draw(mood, button) {
   },motionDelay(820));
   setLid(true);
 }
-for (let i=0; i<16; i++) {
-  const wall = element('i','glass-wall');
-  wall.style.setProperty('--side',i*22.5+'deg');
-  jarBody.append(wall);
+const cap = jarBody.querySelector('.jar-cap');
+for (let i=0; i<40; i++) {
+  const angle = i*9+'deg';
+  for (const [className,parent] of [['glass-wall',jarBody],['glass-shoulder',jarBody],['glass-neck',jarBody],['cap-wall',cap]]) {
+    const facet = element('i',className);
+    facet.style.setProperty('--side', angle);
+    parent.append(facet);
+  }
 }
 for (let i=0; i<100; i++) {
   const paper = element('i','slip');
@@ -2327,7 +2630,88 @@ function jarInvitation(item) {
   return button;
 }
 
-const renderers = {tarro: jarInvitation, foto: photograph, collage: photograph, cita: quote, carta: scrollLetter, trivia: game, afinidad: game, vale: voucher, ticket};
+const renderers = {musica: musicPlayer, tarro: jarInvitation, foto: photograph, collage: photograph, cita: quote, carta: scrollLetter, trivia: game, afinidad: game, vale: voucher, ticket};
+
+// 5. Calendario real de Colombia y modo de simulación.
+const simulation = document.querySelector('#simulation');
+const christmasCount = document.querySelector('#christmas-count');
+const COLOMBIA = new Intl.DateTimeFormat('en-CA', {
+  timeZone:'America/Bogota', year:'numeric',month:'2-digit',day:'2-digit'
+});
+const CHRISTMAS = Date.parse('2026-12-25T00:00:00-05:00');
+const START = Date.UTC(2026,11,5);
+function availableDay(now = new Date()) {
+  const parts = Object.fromEntries(COLOMBIA.formatToParts(now).map(p => [p.type,p.value]));
+  const midnight = Date.UTC(Number(parts.year),Number(parts.month)-1,Number(parts.day));
+  return Math.max(0,Math.min(20,Math.floor((midnight-START)/86400000)+1));
+}
+function refreshCalendar(now = new Date()) {
+  if (!(now instanceof Date)) now = new Date();
+  if (!simulation.checked) {
+    const actual = availableDay(now);
+    if (Number(slider.value) !== actual || output.value === '...') {
+      slider.value = actual;
+      updateDays();
+    }
+  }
+  const remaining = CHRISTMAS - now.getTime();
+  christmasCount.hidden = !(remaining > 0 && remaining <= 3*86400000);
+  if (!christmasCount.hidden) {
+    const seconds=Math.ceil(remaining/1000);
+    const values=[Math.floor(seconds/86400), Math.floor(seconds/3600)%24, Math.floor(seconds/60)%60, seconds%60];
+    ['days','hours','minutes','seconds'].forEach((key,i) => {
+      document.querySelector('#count-'+key).textContent=String(values[i]).padStart(2,'0');
+    });
+  }
+}
+
+// Descarga un boleto vectorial de alta resolución, listo para imprimir o compartir.
+function ticketActions(item, day) {
+  const actions=element('div','ticket-actions');
+  const download=element('button','secondary','Descargar boleto');
+  const print=element('button','secondary','Imprimir boleto');
+  const title=item.titulo;
+  const detail=item.detalle;
+  function printable() {
+    const sheet=element('article','printable-ticket');
+    const kicker=element('p','small',item.acabado==='cine'?'CINEMARK · Invitación personal':'DE DANIEL PARA DAYIS');
+    sheet.append(kicker,element('h2','',title),element('p','',detail),
+      element('p','small','Día '+day+' · Calendario de adviento 2026'),
+      element('p','',item.talon || 'Canjeable con Daniel'),element('div','bars'),
+      element('p','small','Recuerdo personal para Dayis'));
+    return sheet;
+  }
+  download.addEventListener('click',()=>{
+    const esc=text=>String(text).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+    function lines(text,limit) {
+      return text.split(' ').reduce((rows,word)=>{
+        const last=rows.length-1;
+        if(last>=0 && rows[last].length+word.length+1<=limit) rows[last]+=' '+word;
+        else rows.push(word);
+        return rows;
+      },[]);
+    }
+    const t=lines(title,32), d=lines(detail,52);
+    const titleY=110, detailY=titleY+t.length*42+25;
+    const height=detailY+d.length*30+144;
+    const rows=(text,y,step)=>text.map((l,i)=>'<tspan x="36" y="'+(y+i*step)+'">'+esc(l)+'</tspan>').join('');
+    const bars=Array.from({length:39},(_,i)=>'<rect x="'+(36+i*6)+'" y="'+(height-85)+'" width="'+(i%3+1)+'" height="37"/>').join('');
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="820" height="'+height+'" viewBox="0 0 820 '+height+'"><rect width="820" height="'+height+'" rx="22" fill="#fff2e4"/><rect x="12" y="12" width="796" height="'+(height-24)+'" rx="16" fill="none" stroke="#b77e89" stroke-width="2"/><text x="36" y="58" font-family="Arial" font-size="18" fill="#772f45">'+esc(item.acabado==='cine'?'CINEMARK · INVITACIÓN PERSONAL':'DE DANIEL PARA DAYIS')+'</text><text font-family="Georgia" font-size="34" fill="#6d243e">'+rows(t,titleY,42)+'</text><text font-family="Arial" font-size="22" fill="#533942">'+rows(d,detailY,30)+'</text><path d="M36 '+(height-113)+'H784" stroke="#b77e89" stroke-dasharray="5 5"/><g fill="#6d243e">'+bars+'</g><text x="36" y="'+(height-24)+'" font-family="Arial" font-size="14" fill="#6d243e">DÍA '+day+' · VALE PERSONAL · 2026</text></svg>';
+    const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+    const link=element('a');
+    link.href=url;link.download='Dayis-boleto-dia-'+day+'.svg';
+    document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  print.addEventListener('click',()=>{
+    const area=document.querySelector('#print-ticket');
+    area.replaceChildren(printable());
+    document.body.classList.add('printing-ticket');
+    try { window.print(); } finally { document.body.classList.remove('printing-ticket');area.replaceChildren(); }
+  });
+  actions.append(download,print);
+  return actions;
+}
 
 // 5. Casillas y ciclo de vida del diálogo.
 const shapes = {
@@ -2354,6 +2738,7 @@ function makeCard(day) {
 
 let activeView;
 function renderLetter(day) {
+  letter.dataset.day = day.dia;
   activeView?.abort();
   activeView = new AbortController();
   const selections = new Map();
@@ -2361,14 +2746,10 @@ function renderLetter(day) {
   title.id = 'letter-title';
   letter.replaceChildren(element('span', 'small', 'Día ' + day.dia + ' · ' + day.fecha), title);
   letter.append(...day.mensaje.map(text => element('p', '', text)));
-  if (day.audio) letter.append(voicePlayer(day.audio));
+  if (day.audio) day.audio.forEach((file,index) => letter.append(voicePlayer(file,index,day.audio.length)));
   for (const item of day.sorpresas) letter.append(renderers[item.tipo](item, day.dia, selections));
   if (day.respuesta) letter.append(answerForm(day, day.respuesta, selections));
-  const link = element('a', 'link', 'Buscar la canción en Spotify ↗');
-  link.href = day.cancion;
-  link.rel = 'noopener noreferrer';
-  link.target = '_blank';
-  letter.append(link, element('p', 'signature', 'Con amor, Daniel'));
+  letter.append(element('p', 'signature', 'Con amor, Daniel'));
 }
 
 function cancelOpening() {
@@ -2378,11 +2759,13 @@ function cancelOpening() {
 }
 
 function openLetter(card, day) {
+  if (!simulation.checked) refreshCalendar();
   if (card.disabled || pendingCard || dialog.open) return;
   pendingCard = card;
   card.classList.add('opening');
   effect('apertura');
   revealTimer = setTimeout(() => {
+    if (card.disabled) { cancelOpening(); return; }
     renderLetter(day);
     cancelOpening();
     card.focus({preventScroll: true});
@@ -2394,12 +2777,16 @@ function openLetter(card, day) {
 function updateDays() {
   const day = Number(slider.value);
   cancelOpening();
+  if (dialog.open && Number(letter.dataset.day) > day) {
+    if (reader.open) reader.close();
+    dialog.close();
+  }
   jarShortcut.hidden = day < jarDay;
   if (day < jarDay) {
     if (note.open) note.close();
     if (jarDialog.open) jarDialog.close();
   }
-  output.value = 'día ' + day;
+  output.value = day === 0 ? 'Próximamente' : 'día ' + day;
   slider.setAttribute('aria-valuetext', output.value);
   for (const card of grid.children) {
     const number = Number(card.dataset.day);
@@ -2412,7 +2799,12 @@ function updateDays() {
 }
 
 grid.append(...CALENDARIO_DATA.map(makeCard));
-slider.addEventListener('input', updateDays);
+slider.addEventListener('input', () => { if (simulation.checked) updateDays(); });
+simulation.addEventListener('change', () => {
+  slider.disabled = !simulation.checked;
+  if (!simulation.checked) refreshCalendar();
+  else updateDays();
+});
 sound.addEventListener('click', () => {
   const enabled = sound.getAttribute('aria-pressed') !== 'true';
   sound.setAttribute('aria-pressed', String(enabled));
@@ -2430,7 +2822,7 @@ dialog.addEventListener('close', () => {
   activeView?.abort();
   if (reader.open) reader.close();
   resetEnvelope();
-  letter.querySelector('audio')?.pause();
+  for (const audio of letter.querySelectorAll('audio')) { audio.pause(); audio.removeAttribute('src'); audio.load(); }
   letter.replaceChildren();
 });
 
@@ -2441,7 +2833,10 @@ for (let i = 0; i < 28; i++) {
   star.style.cssText = `left:${(i*47+3)%100}%;top:${(i*31+4)%100}%;font-size:${8+i%5}px;opacity:.45;animation-delay:-${i%7}s`;
   particles.append(star);
 }
-updateDays();
+refreshCalendar();
+setInterval(refreshCalendar,1000);
+window.addEventListener('pageshow',refreshCalendar);
 </script>
+<div id="print-ticket"></div>
 </body>
 </html>
